@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Holodomor 1932–33 · Primary Sources &amp; Archives</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#E8E9E3;
+    --paper-card:#F2F2EC;
+    --ink:#20242B;
+    --ink-soft:#4A5058;
+    --rule:#C4C6BC;
+    --stamp:#7E2A26;
+    --link:#2E4A6B;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+
+  /* ---------- header ---------- */
+  header{
+    border-bottom:3px double var(--rule);
+    padding:64px 0 40px;
+  }
+  .kicker{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--stamp);
+    margin-bottom:18px;
+  }
+  h1{
+    font-family:'Spectral',serif;
+    font-weight:300;
+    font-size:clamp(34px,6vw,56px);
+    line-height:1.08;
+    letter-spacing:-0.01em;
+  }
+  h1 strong{font-weight:700}
+  .lede{
+    max-width:620px;
+    margin-top:22px;
+    color:var(--ink-soft);
+    font-size:17px;
+  }
+  nav.toc{
+    margin-top:34px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 22px;
+  }
+  nav.toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+  nav.toc a:hover,nav.toc a:focus-visible{color:var(--stamp);border-color:var(--stamp)}
+
+  /* ---------- sections ---------- */
+  section{padding:52px 0 8px}
+  h2{
+    font-family:'Spectral',serif;
+    font-weight:600;
+    font-size:26px;
+    margin-bottom:6px;
+  }
+  .section-note{
+    color:var(--ink-soft);
+    font-size:15px;
+    max-width:640px;
+    margin-bottom:28px;
+  }
+
+  /* ---------- document cards ---------- */
+  .doc{
+    background:var(--paper-card);
+    border:1px solid var(--rule);
+    border-left:4px solid var(--ink);
+    padding:22px 26px 20px;
+    margin-bottom:20px;
+    position:relative;
+  }
+  .doc.stamped{border-left-color:var(--stamp)}
+  .doc-date{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--stamp);
+    margin-bottom:8px;
+  }
+  .doc h3{
+    font-family:'Spectral',serif;
+    font-weight:600;
+    font-size:19.5px;
+    line-height:1.3;
+    margin-bottom:10px;
+  }
+  .doc p{font-size:15px;color:var(--ink-soft);margin-bottom:10px}
+  .doc p:last-of-type{margin-bottom:0}
+  .archive-ref{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12.5px;
+    color:var(--ink);
+    background:transparent;
+    border-top:1px dashed var(--rule);
+    margin-top:14px;
+    padding-top:10px;
+  }
+  .archive-ref span{color:var(--stamp)}
+  a.doclink{
+    color:var(--link);
+    text-decoration:underline;
+    text-underline-offset:3px;
+    text-decoration-thickness:1px;
+    word-break:break-word;
+  }
+  a.doclink:hover,a.doclink:focus-visible{color:var(--stamp)}
+
+  /* ---------- archives list ---------- */
+  .arch-list{list-style:none}
+  .arch-list li{
+    border-top:1px solid var(--rule);
+    padding:18px 0;
+  }
+  .arch-list li:last-child{border-bottom:1px solid var(--rule)}
+  .arch-name{
+    font-family:'Spectral',serif;
+    font-weight:600;
+    font-size:18px;
+  }
+  .arch-list p{font-size:15px;color:var(--ink-soft);margin-top:4px}
+
+  footer{
+    margin-top:64px;
+    border-top:3px double var(--rule);
+    padding:26px 0 56px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    color:var(--ink-soft);
+  }
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  @media (max-width:560px){
+    .doc{padding:18px 16px 16px}
+    header{padding:44px 0 30px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="kicker">Dossier · compiled 13 July 2026</div>
+    <h1>The Holodomor, 1932–33<br><strong>Primary sources &amp; archives</strong></h1>
+    <p class="lede">Key documents on the famine in Soviet Ukraine: Stalin's correspondence, internal warnings, the cover-up, the decrees that sealed the republic — with links to full English translations, sourcebooks, and the holding archives.</p>
+    <nav class="toc" aria-label="Contents">
+      <a href="#stalin">I. Stalin's letters</a>
+      <a href="#warnings">II. Warnings from within</a>
+      <a href="#coverup">III. The cover-up</a>
+      <a href="#decrees">IV. Decrees &amp; directives</a>
+      <a href="#sourcebooks">V. Sourcebooks</a>
+      <a href="#russian">VI. Russian archival collections</a>
+      <a href="#foreign">VII. Foreign diplomats &amp; refused aid</a>
+      <a href="#archives">VIII. Archives</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ==================== I ==================== -->
+  <section id="stalin">
+    <h2>I. Stalin's letters</h2>
+    <p class="section-note">Stalin spent summers away from Moscow and governed by letter. His correspondence with Lazar Kaganovich — held in RGASPI fond 81 and published in full in 2001 (Russian) and 2003 (English, Yale UP) — is the core record of how the Kremlin viewed and directed events in Ukraine.</p>
+
+    <article class="doc stamped">
+      <div class="doc-date">11 August 1932</div>
+      <h3>Stalin to Kaganovich — "we will lose Ukraine"</h3>
+      <p>The most cited letter of the famine. Stalin complains that roughly fifty raion Party committees in Kyiv and Dnipropetrovsk oblasts have rejected the grain-procurement plan as unrealistic; dismisses Kosior, Chubar, and GPU chief Redens as inadequate; claims the 500,000-member Ukrainian party is riddled with hidden Petliurites and agents of Piłsudski; and twice warns that without immediate intervention the USSR will lose Ukraine. He orders Kaganovich installed as party chief and Balitsky sent in to run the GPU, with the goal of making Ukraine a "fortress" of the USSR.</p>
+      <p><a class="doclink" href="https://education.holodomor.ca/teaching-materials/primary-documents/letter-from-stalin-to-kaganovich-on-changing-ukrainian-ssr-leadership-excerpt/">Full English text — HREC Education</a></p>
+      <div class="archive-ref"><span>Archive:</span> RGASPI, f. 81, op. 3, spr. 99, ll. 146–151 · Stalin i Kaganovich. Perepiska 1931–1936, pp. 273–274</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">15 June 1932</div>
+      <h3>Stalin to Kaganovich — rejecting Ukrainian appeals</h3>
+      <p>Responding to the pleas of Chubar and Petrovsky (below), Stalin dismisses the requests for reduced quotas and aid, writing that Ukraine has already been given more than enough. He accuses the Ukrainian leaders of seeking outside help instead of mobilising their own resources.</p>
+      <p><a class="doclink" href="https://holodomor.ca/wp-content/uploads/2016/09/6.HolodomorDocuments-MY.docx.pdf">In the Holodomor Reader documents PDF — HREC</a></p>
+      <div class="archive-ref"><span>Published:</span> Holodomor of 1932–33 in Ukraine (Pyrih, 2008), p. 40</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">2 July 1932</div>
+      <h3>Stalin to Kaganovich &amp; Molotov — on the Ukrainian leadership</h3>
+      <p>Ahead of the III All-Ukrainian Party Conference, Stalin attacks Chubar's "criminally frivolous" attitude and insists Kaganovich and Molotov attend in person to isolate the "whining" officials and force through the grain plan.</p>
+      <p><a class="doclink" href="https://holodomor.ca/wp-content/uploads/2020/05/7_HR_Documents.pdf">In the Holodomor Reader documents PDF — HREC</a></p>
+      <div class="archive-ref"><span>Published:</span> The Stalin–Kaganovich Correspondence 1931–36 (Yale, 2003), p. 152</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">18 June 1932</div>
+      <h3>Stalin to Kaganovich &amp; Molotov — organising the 1932 procurement campaign</h3>
+      <p>Stalin sets out how the grain-procurement campaign is to be run for the harvest that would trigger the mass famine, insisting on fulfilment of the plan despite the failures of 1931.</p>
+      <p><a class="doclink" href="https://holodomor.ca/wp-content/uploads/2020/05/7_HR_Documents.pdf">In the Holodomor Reader documents PDF — HREC</a></p>
+      <div class="archive-ref"><span>Published:</span> The Stalin–Kaganovich Correspondence 1931–36 (Yale, 2003), pp. 138–139</div>
+    </article>
+  </section>
+
+  <!-- ==================== II ==================== -->
+  <section id="warnings">
+    <h2>II. Warnings from within the regime</h2>
+    <p class="section-note">By mid-1932 senior Ukrainian communists were reporting famine directly to Stalin and Molotov. These letters prove the leadership knew — a year before the famine's peak.</p>
+
+    <article class="doc">
+      <div class="doc-date">10 June 1932</div>
+      <h3>Petrovsky to Molotov &amp; Stalin — famine in the countryside</h3>
+      <p>Hryhorii Petrovsky, head of the Ukrainian SSR's nominal parliament, reports touring six raions and finding a considerable part of the countryside already engulfed in famine, with peasants swollen from starvation cursing him at village meetings. He concedes the state had greatly overdone procurements.</p>
+      <p><a class="doclink" href="https://holodomor.ca/wp-content/uploads/2020/04/Letter-from-Hryhorii-Petrovsky-to-Molotov-and-Stalin.pdf">Full English excerpt (PDF) — HREC</a></p>
+      <div class="archive-ref"><span>Published:</span> Holodomor of 1932–33 in Ukraine (Pyrih, 2008), pp. 33–36</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">10 June 1932</div>
+      <h3>Chubar to Molotov &amp; Stalin — on agricultural collapse</h3>
+      <p>Written the same day as Petrovsky's letter. Vlas Chubar, head of the Ukrainian government, details the deteriorating agricultural situation and appeals for relief. Stalin's contemptuous reaction is the 15 June letter above.</p>
+      <p><a class="doclink" href="https://holodomor.ca/wp-content/uploads/2020/05/7_HR_Documents.pdf">In the Holodomor Reader documents PDF — HREC</a></p>
+      <div class="archive-ref"><span>Published:</span> Holodomor of 1932–33 in Ukraine (Pyrih, 2008), pp. 36–38</div>
+    </article>
+  </section>
+
+  <!-- ==================== III ==================== -->
+  <section id="coverup">
+    <h2>III. The cover-up</h2>
+    <p class="section-note">The regime managed information as deliberately as it managed grain.</p>
+
+    <article class="doc">
+      <div class="doc-date">6 July 1932</div>
+      <h3>Molotov &amp; Kaganovich telegram to Stalin — controlling the press</h3>
+      <p>From Kharkiv, the two envoys advise that criticism of the Ukrainian party be published only in moderate tones, with no facts printed about conditions in the affected regions — explicitly to avoid giving material to the foreign press.</p>
+      <p><a class="doclink" href="https://holodomor.ca/wp-content/uploads/2016/09/6.HolodomorDocuments-MY.docx.pdf">In the Holodomor Reader documents PDF — HREC</a></p>
+      <div class="archive-ref"><span>Published:</span> Holodomor 1932–1933 rokiv v Ukraïni (Pyrih, 2007), p. 232</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">1932–1934</div>
+      <h3>Falsified death registration</h3>
+      <p>Recording "hunger" as a cause of death was forbidden; certificates cited typhus, exhaustion, or old age instead. In 1934 the civil-registry death books were transferred to the GPU. Secret village-council death lists discovered later show roughly double the officially recorded mortality.</p>
+      <p><a class="doclink" href="https://holodomormuseum.org.ua/en/the-history-of-the-holodomor/">Overview — National Museum of the Holodomor-Genocide, Kyiv</a></p>
+    </article>
+  </section>
+
+  <!-- ==================== IV ==================== -->
+  <section id="decrees">
+    <h2>IV. Decrees &amp; directives</h2>
+    <p class="section-note">The legal machinery of the famine: confiscation, blacklisting, and the sealing of the republic's borders.</p>
+
+    <article class="doc">
+      <div class="doc-date">7 August 1932</div>
+      <h3>"Five Ears of Grain" law — on the protection of socialist property</h3>
+      <p>Declared all collective-farm produce state property and made its theft — even gleaning by a child — punishable by execution or ten years' imprisonment. By early 1933 tens of thousands had been sentenced under it, with thousands executed.</p>
+      <p><a class="doclink" href="https://holodomor.ca/resources/documents-and-sources/documents/">HREC Key Soviet Documents collection</a></p>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">18 November 1932</div>
+      <h3>"Black boards" resolution &amp; fines in kind</h3>
+      <p>Introduced blacklisting: villages and collective farms placed on the "black board" faced total food seizure, a trade and goods embargo, a departure ban, and encirclement by GPU and militia units. The regime was applied in about 180 districts — a quarter of the Ukrainian SSR. A parallel measure allowed fines in kind, letting brigades seize not just grain but all food and saleable property.</p>
+      <p><a class="doclink" href="https://holodomormuseum.org.ua/en/the-history-of-the-holodomor/">Overview — Holodomor Museum</a> · <a class="doclink" href="https://holodomor.ca/resources/documents-and-sources/documents/">Documents — HREC</a></p>
+    </article>
+
+    <article class="doc stamped">
+      <div class="doc-date">22 January 1933</div>
+      <h3>Directive "Preventing the Mass Exodus of Peasants who are Starving"</h3>
+      <p>Signed by Stalin and Molotov; called "the smoking gun" by historian Roman Serbyn. It banned starving peasants in Ukraine and the Kuban from travelling in search of food, blaming the exodus on enemies of Soviet power, and was extended to the Lower Volga on 16 February. Combined with the December 1932 internal-passport system (denied to farmers), it locked some 22.4 million people inside the famine zone. In March 1933 alone the GPU reported intercepting or arresting 219,460 people at its checkpoints.</p>
+      <p><a class="doclink" href="https://holodomor.ca/resources/documents-and-sources/documents/">HREC Key Soviet Documents</a> · <a class="doclink" href="https://en.wikipedia.org/wiki/Causes_of_the_Holodomor">Context and figures — Wikipedia, Causes of the Holodomor</a></p>
+      <div class="archive-ref"><span>Note:</span> follow-up joint CC/Sovnarkom directive issued 23 January 1933</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">1 January 1933</div>
+      <h3>New Year telegram &amp; Politburo resolution</h3>
+      <p>Based on Stalin's same-day telegram to the Ukrainian leadership, the resolution threatened farmers who "conceal grain" with prosecution under the draconian 7 August law — effectively authorising the door-to-door search brigades of early 1933.</p>
+      <p><a class="doclink" href="https://holodomor.ca/wp-content/uploads/2020/05/7_HR_Documents.pdf">In the Holodomor Reader documents PDF — HREC</a></p>
+    </article>
+  </section>
+
+  <!-- ==================== V ==================== -->
+  <section id="sourcebooks">
+    <h2>V. Sourcebooks &amp; document collections</h2>
+    <p class="section-note">The fastest routes into the full documentary record, in English and Ukrainian.</p>
+
+    <article class="doc">
+      <h3>The Holodomor Reader — Klid &amp; Motyl, eds.</h3>
+      <p>The standard English sourcebook: roughly 200 excerpted texts spanning Stalin's correspondence, Soviet decrees, foreign diplomatic reports, survivor accounts, and literature.</p>
+      <p><a class="doclink" href="https://holodomor.ca/wp-content/uploads/2020/05/1_HR_Table-of-Contents.pdf">Table of contents (PDF)</a> · <a class="doclink" href="https://holodomor.ca/wp-content/uploads/2020/05/7_HR_Documents.pdf">Documents section (PDF)</a></p>
+    </article>
+
+    <article class="doc">
+      <h3>Holodomor of 1932–33 in Ukraine: Documents and Materials — Pyrih, ed.</h3>
+      <p>Kyiv-Mohyla Academy, 2008: 73 key documents from Communist Party and KGB archives in English translation. The fuller 2007 Ukrainian edition contains nearly 700 official documents plus diaries and photographs.</p>
+      <p><a class="doclink" href="https://education.holodomor.ca/educational-resources-list/pyrih-documents/">Pyrih documents — HREC Education</a></p>
+    </article>
+
+    <article class="doc">
+      <h3>The Stalin–Kaganovich Correspondence 1931–36</h3>
+      <p>Yale University Press (Annals of Communism), 2003 — the complete unabridged letters from RGASPI fond 81. Russian original: Stalin i Kaganovich. Perepiska 1931–1936 (Moscow, 2001).</p>
+      <p><a class="doclink" href="https://holodomorct.org/holodomor-information-links/holodomor-primary-sources/">Listed with other primary sources — Connecticut Holodomor Committee</a></p>
+    </article>
+
+    <article class="doc">
+      <h3>The Foreign Office and the Famine — Carynnyk, Luciuk &amp; Kordan, eds.</h3>
+      <p>85 British diplomatic documents from 1932–35 showing what the British government knew about the famine and how it chose to respond.</p>
+      <p><a class="doclink" href="https://holodomorct.org/holodomor-information-links/holodomor-primary-sources/">Details — Connecticut Holodomor Committee sources page</a></p>
+    </article>
+
+    <article class="doc">
+      <h3>HREC Key Soviet Documents portal</h3>
+      <p>Curated, English-translated Soviet documents with archival references — the best free starting point online.</p>
+      <p><a class="doclink" href="https://holodomor.ca/resources/documents-and-sources/documents/">holodomor.ca — Documents &amp; Sources</a> · <a class="doclink" href="https://education.holodomor.ca/teaching-materials/primary-documents/">HREC Education primary documents</a></p>
+    </article>
+  </section>
+
+  <!-- ==================== VI ==================== -->
+  <section id="russian">
+    <h2>VI. Russian archival collections &amp; document series</h2>
+    <p class="section-note">The largest declassification projects were run from Moscow, drawing on RGASPI, GARF, RGAE, RGVA, the Presidential Archive (AP RF), and the FSB Central Archive (former OGPU files). Most are in Russian; several are fully readable online.</p>
+
+    <article class="doc stamped">
+      <div class="doc-date">Rosarkhiv · 3 volumes · 2011–2013</div>
+      <h3>Golod v SSSR 1929–1934 (Famine in the USSR) — Kondrashin, ed.</h3>
+      <p>The Federal Archival Agency's flagship declassification project: previously unknown documents from the central archives of Russia, Belarus, and Kazakhstan. Volume 2 (July 1932 – July 1933, 912 pp.) covers the famine's culmination and includes documents showing how Stalin and his circle assessed the food situation while grain exports continued. All three volumes are readable free online.</p>
+      <p><a class="doclink" href="https://istmat.org/node/32514">Full series — istmat.org</a> · <a class="doclink" href="https://istmat.org/node/24697">Vol. 1, bk. 1</a> · <a class="doclink" href="https://istmat.org/node/24828">Vol. 1, bk. 2</a> · <a class="doclink" href="https://istmat.org/node/41248">Vol. 3</a> · <a class="doclink" href="https://docs.historyrussia.org/ru/nodes/296565-golod-v-sssr-1929-1934-v-3-t-t-2-iyul-1932-iyul-1933">Vol. 2 — Electronic Library of Historical Documents</a></p>
+      <div class="archive-ref"><span>Drawn from:</span> GARF · RGASPI · RGAE · RGVA · AP RF · TsA FSB</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">ROSSPEN · 5 volumes · 1999–2006</div>
+      <h3>Tragediia sovetskoi derevni (The Tragedy of the Soviet Countryside) — Danilov, Manning &amp; Viola, eds.</h3>
+      <p>The monumental Russian–international series on collectivisation and dekulakisation, compiled by a team of more than forty historians and archivists. Volume 3 (late 1930–1933) is devoted to the famine years, publishing Politburo protocols, Stalin's telegrams, and OGPU material — e.g. the document at RGASPI f. 558, op. 11, d. 741 appears at TSD iii, pp. 644–645. Volume 1 exists in English as <em>The War Against the Peasantry, 1927–1930</em> (Yale UP).</p>
+      <p><a class="doclink" href="https://discoverarchives.library.utoronto.ca/downloads/tragedy-of-soviet-countryside-collection.pdf">Collection finding aid (incl. Stalin's Oct.–Nov. 1932 telegrams to Molotov) — Univ. of Toronto, Fisher Library</a> · <a class="doclink" href="https://dokumen.pub/the-war-against-the-peasantry-1927-1930-the-tragedy-of-the-soviet-countryside-volume-one-9780300127829.html">English vol. 1 details</a></p>
+      <div class="archive-ref"><span>Archive base:</span> RGASPI (incl. f. 17 Politburo, f. 558 Stalin) · RGAE · TsA FSB</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">Moscow, 1995 · Yale UP English edition</div>
+      <h3>Stalin's Letters to Molotov, 1925–1936</h3>
+      <p>Stalin's private letters to his closest deputy, from the Stalin fond. They document the export-first logic behind procurement — including his August 1930 insistence on forcing up grain exports at maximum pace to fund industrialisation — and his hard line toward peasant "sabotage."</p>
+      <p><a class="doclink" href="https://portal.rusarchives.ru/publication/golod.shtml">Cited throughout the Rosarkhiv famine survey (below)</a></p>
+      <div class="archive-ref"><span>Published:</span> Pis'ma I. V. Stalina V. M. Molotovu 1925–1936 (M., 1995) · English: Yale UP, 1995 · RGASPI f. 558</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">ROSSPEN · 2000–2005</div>
+      <h3>Sovetskaia derevnia glazami VChK–OGPU–NKVD (The Soviet Village through the Eyes of the Secret Police) — Berelowitch &amp; Danilov, eds.</h3>
+      <p>Secret-police surveillance reports (svodki) on the countryside. Volume 3 covers 1930–1934: OGPU reporting on famine conditions, peasant flight, unrest, and repression — material otherwise locked in the FSB Central Archive, whose catalogues historians still cannot consult.</p>
+      <p><a class="doclink" href="https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/great-ukrainian-famine-1932-33.html">Discussed with archival citations — Sciences Po Mass Violence encyclopedia (Graziosi/Werth school)</a></p>
+      <div class="archive-ref"><span>Archive base:</span> TsA FSB RF, f. 2 (OGPU Secret Political Department)</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">12 March 1933</div>
+      <h3>Politburo protocol on GPU powers in Ukraine (osobaia papka)</h3>
+      <p>From the Politburo "special files" — the highest-secrecy series. The protocol strengthened the Ukrainian GPU's prerogatives in fighting "uprisings," including application of the "supreme measure of social defence" — the death penalty — at the famine's height.</p>
+      <p><a class="doclink" href="https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/great-ukrainian-famine-1932-33.html">Cited in the Sciences Po survey, n. 23</a></p>
+      <div class="archive-ref"><span>Archive:</span> RGASPI, f. 17, op. 162, d. 14, ll. 89–96</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">April 1933</div>
+      <h3>Stalin–Sholokhov correspondence on famine in the Don/Kuban</h3>
+      <p>The writer Mikhail Sholokhov wrote to Stalin at length describing famine conditions in his Veshenskaia district and urging grain relief. Stalin telegraphed back promising whatever was required and asking for a figure; the Politburo granted 700 tons — then Stalin's follow-up letter scolded Sholokhov and defended the procurement campaign against the "saboteur" grain-growers. A rare case of Stalin personally acknowledging and rationing famine relief.</p>
+      <p><a class="doclink" href="https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933">Summarised with the exchange — Wikipedia, Soviet famine of 1930–1933</a></p>
+      <div class="archive-ref"><span>Archive:</span> RGASPI, Stalin fond (f. 558) · published in the Rosarkhiv famine series</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">Rosarkhiv survey article</div>
+      <h3>"Documents of Russian archives on the famine of 1932–33 in the USSR" — Kondrashin &amp; Tiurina</h3>
+      <p>A dense, fully-referenced survey on the official Archives of Russia portal, citing file-level references across AP RF (f. 3, op. 40), TsA FSB (f. 2), RGASPI (f. 17, op. 162), and RGAE (f. 8043) — a useful map of exactly which fondy hold the famine record, including evidence of famine deaths as early as 1929–30.</p>
+      <p><a class="doclink" href="https://portal.rusarchives.ru/publication/golod.shtml">Full article — portal.rusarchives.ru</a></p>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">Moscow, 2009</div>
+      <h3>Golod v SSSR 1930–1934 gg. — Rosarkhiv document selection</h3>
+      <p>A single-volume selection of famine documents from six central archives — GARF, RGASPI, RGAE, RGVA, AP RF, and the FSB Central Archive — that preceded the full three-volume series. A companion French-published collection, <em>Lettres de Kharkov</em> (Graziosi, ed.), gathers Italian diplomatic dispatches from Kharkiv for the outside view.</p>
+      <p><a class="doclink" href="http://rgae.ru/novosti/vyshel-v-svet-tretii-zavershayushchii-tom-dokumentalnoi-serii-golod-v-sssr-1929-1934.shtml">Series background — RGAE (Russian State Archive of the Economy)</a></p>
+    </article>
+  </section>
+
+  <!-- ==================== VII ==================== -->
+  <section id="foreign">
+    <h2>VII. Foreign diplomats &amp; the refused aid</h2>
+    <p class="section-note">European consuls in Kharkiv, Kyiv, Odesa, and Moscow reported the famine accurately in secret dispatches while their governments stayed publicly silent. Every offer of outside relief was refused: Moscow's position was that no famine existed.</p>
+
+    <article class="doc stamped">
+      <div class="doc-date">August–December 1933 · Vienna</div>
+      <h3>Cardinal Innitzer's relief committee — and Moscow's refusal</h3>
+      <p>At the urging of Metropolitan Andrei Sheptytsky of Lviv, Cardinal Theodor Innitzer of Vienna issued a worldwide appeal on behalf of the starving (published in the Austrian press, 19 August 1933) and founded the Inter-Confessional and International Committee for Assistance to the Starving in the USSR — Catholic, Orthodox, Protestant, and Jewish figures together, including Vienna's chief rabbi David Feuchtwang. The Soviet government emphatically denied any famine existed and refused the committee's offers of assistance. The Kharkiv photographs smuggled out by Austrian engineer Alexander Wienerberger — the "Innitzer album," still held in the Vienna Diocesan Archive — were the committee's visual evidence.</p>
+      <p><a class="doclink" href="https://holodomormuseum.org.ua/en/news/the-catholic-church-honored-the-memory-of-cardinal-theodor-innitzer/">Innitzer's appeal and committee — Holodomor Museum</a> · <a class="doclink" href="https://euromaidanpress.com/2020/11/28/an-austrian-engineer-showed-these-holodomor-photos-to-cardinal-innitzer-in-1933-pleading-for-aid-to-the-starving/">The Wienerberger photographs — Euromaidan Press</a> · <a class="doclink" href="https://www.garethjones.org/soviet_articles/innitzer.htm">Contemporary NYT report, 20 Aug 1933 — garethjones.org</a></p>
+      <div class="archive-ref"><span>Full appeal text:</span> "To the Christian World!" — reprinted in Holodomor Studies 1, no. 1 (2009), pp. 102–103; also in the Holodomor Reader documents PDF</div>
+    </article>
+
+    <article class="doc stamped">
+      <div class="doc-date">27 September 1933 · Geneva</div>
+      <h3>The League of Nations discussion — aid blocked</h3>
+      <p>The famine reached the Council of the League of Nations only because Ukrainian parliamentarians from Poland and Romania and allied organisations pushed it there — no member state would sponsor the question. The Council referred the matter to the International Red Cross, which had led the 1921–22 relief effort; this time Soviet diplomats replied that there was no famine in the USSR, and no relief was permitted. A letter from the Liaison Committee of Women's International Organisations to the Council president (26 September 1933) is among the appeal documents preserved in The Foreign Office and the Famine.</p>
+      <p><a class="doclink" href="https://utppublishing.com/doi/10.3138/ukrainamoderna.30-31.325">Detailed study of the international relief campaigns — Ukraina Moderna</a></p>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">May 1933 – February 1934 · Kharkiv</div>
+      <h3>Italian consular dispatches — Sergio Gradenigo</h3>
+      <p>The most penetrating foreign reporting of the famine. From 31 May 1933 the Italian royal consul in Kharkiv sent dispatches every two weeks. His report "The Famine and the Ukrainian Question" judged the hunger deliberately organised to "teach the peasant a lesson" and predicted the disaster would Russify Ukraine's ethnographic character. Later dispatches covered sanitation collapse, cannibalism, and Skrypnyk's suicide. Published as Lettere da Kharkov (Graziosi, ed., Turin 1991; first in Cahiers du monde russe, 1989; Ukrainian edition Lysty z Kharkova); English excerpts in the US Commission report below.</p>
+      <p><a class="doclink" href="https://www.cambridge.org/core/journals/nationalities-papers/article/nonsoviet-perspectives-on-the-great-famine-a-comparative-analysis-of-british-italian-polish-and-german-sources/C83F7316FDC2B0B36A33344A57669895">Comparative study of British, Italian, Polish &amp; German sources — Nationalities Papers (open access)</a> · <a class="doclink" href="https://holodomor.ca/wp-content/uploads/2020/05/7_HR_Documents.pdf">Gradenigo excerpts in the Holodomor Reader documents PDF</a></p>
+      <div class="archive-ref"><span>Archive:</span> Historical Archive of the Italian Ministry of Foreign Affairs (ASMAE), Rome</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">1932–1935 · Moscow &amp; London</div>
+      <h3>British Foreign Office documents</h3>
+      <p>The Foreign Office and the Famine (Carynnyk, Luciuk &amp; Kordan, eds., 1988) publishes 85 documents: Ambassador Sir Esmond Ovey's "Situation in Soviet Union" dispatch (5 March 1933), William Strang's reporting from Moscow (17 July 1933), and the internal minutes showing London knew the scale of the catastrophe and chose not to act or speak. Includes the appeal correspondence sent to the League.</p>
+      <p><a class="doclink" href="https://holodomor.ca/wp-content/uploads/2020/05/7_HR_Documents.pdf">Excerpts in the Holodomor Reader documents PDF</a> · <a class="doclink" href="https://holodomorct.org/holodomor-information-links/holodomor-primary-sources/">Book details — Connecticut Holodomor Committee</a></p>
+      <div class="archive-ref"><span>Archive:</span> The National Archives (UK), Foreign Office files (FO 371)</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">1933–1935 · Moscow, Kharkiv, Odesa</div>
+      <h3>German diplomatic reports</h3>
+      <p>Agricultural attaché Otto Schiller's report "Conditions in Northern Caucasus in Spring of 1933" (23 May 1933) was so telling it was forwarded to Anthony Eden by the Duchess of Atholl. German consulates in Kharkiv and Odesa reported extensively, particularly on the starving ethnic-German colonists. Collected in Dmytro Zlepko's Der ukrainische Hunger-Holocaust (1988, from German Foreign Office archives); several consular reports also appear in the free Polish–Ukrainian IPN volume below.</p>
+      <p><a class="doclink" href="https://przystanekhistoria.pl/download/166/147014/PolandandUkrainekomplet1.pdf">Poland and Ukraine in the 1930s–1940s — IPN documents volume (free PDF, incl. German consular reports)</a> · <a class="doclink" href="https://www.kyivpost.com/post/4786">On the German dispatches (Fonzi's research) — Kyiv Post</a></p>
+      <div class="archive-ref"><span>Archive:</span> Politisches Archiv des Auswärtigen Amts, Berlin</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">1932–1934 · Kharkiv &amp; Kyiv</div>
+      <h3>Polish Foreign Ministry &amp; intelligence documents</h3>
+      <p>Poland ran the best intelligence network in Soviet Ukraine. Consular reports from Kharkiv — on the nationality question (8 May 1933), the mood of the population (18 November 1933), and the reversal of Bolshevik policy (6 January 1934) — are published in Jan Jacek Bruski's Hołodomor 1932–1933 (Warsaw, 2008) and Pomór w "Raju Bolszewickim" (2009).</p>
+      <p><a class="doclink" href="https://holodomor.ca/wp-content/uploads/2020/05/7_HR_Documents.pdf">Polish document excerpts in the Holodomor Reader documents PDF</a> · <a class="doclink" href="https://przystanekhistoria.pl/download/166/147014/PolandandUkrainekomplet1.pdf">IPN joint documents volume (free PDF)</a></p>
+      <div class="archive-ref"><span>Archive:</span> Archiwum Akt Nowych &amp; CAW military archive, Warsaw</div>
+    </article>
+
+    <article class="doc">
+      <div class="doc-date">Washington, 1988</div>
+      <h3>US Commission on the Ukraine Famine — Investigation of the Ukrainian Famine, 1932–1933</h3>
+      <p>The congressional commission's Report to Congress plus its document volumes: the main English-language home of the Gradenigo dispatches and other diplomatic material, alongside survivor testimony. Its finding that the Soviets deliberately blocked peasants from leaving famine regions was later corroborated by the 22 January 1933 directive when the archives opened.</p>
+      <p><a class="doclink" href="https://education.holodomor.ca/teaching-materials/us-commission/">Findings of the US Commission — HREC Education</a></p>
+    </article>
+  </section>
+
+  <!-- ==================== VIII ==================== -->
+  <section id="archives">
+    <h2>VIII. The archives themselves</h2>
+    <ul class="arch-list">
+      <li>
+        <div class="arch-name">RGASPI — Russian State Archive of Socio-Political History, Moscow</div>
+        <p>The central party archive: the Stalin fond (f. 558), the Kaganovich fond (f. 81), and the Central Committee/Politburo records (f. 17), including the top-secret osobye papki (op. 162). Source of the Stalin–Kaganovich letters, the Stalin–Molotov letters, and most published Politburo famine decisions.</p>
+      </li>
+      <li>
+        <div class="arch-name">GARF — State Archive of the Russian Federation, Moscow</div>
+        <p>Soviet state (as opposed to party) records: Sovnarkom, TsIK, procuracy, and OGPU-adjacent state bodies. A major source for the Golod v SSSR series; large runs are available on microfilm at the Hoover Institution.</p>
+      </li>
+      <li>
+        <div class="arch-name">RGAE — Russian State Archive of the Economy, Moscow</div>
+        <p>Records of the economic commissariats — procurement, agriculture, supply (e.g. f. 8043, Narkomsnab), grain-export figures. Co-lead of the Golod v SSSR project. <a class="doclink" href="http://rgae.ru">rgae.ru</a></p>
+      </li>
+      <li>
+        <div class="arch-name">TsA FSB RF — Central Archive of the Federal Security Service, Moscow</div>
+        <p>The former OGPU archive (f. 2): famine svodki, border-blockade and interception reports, censored-letter compilations. Access is at the FSB's discretion and catalogues are closed; its famine material is known mainly through the ROSSPEN and Rosarkhiv publications above.</p>
+      </li>
+      <li>
+        <div class="arch-name">AP RF — Archive of the President of the Russian Federation, Moscow</div>
+        <p>The former Politburo archive (f. 3): the innermost decision records, cited file-by-file in the Rosarkhiv survey (e.g. f. 3, op. 40, d. 77 on famine-era decisions). Largely closed; documents surface via the published series.</p>
+      </li>
+      <li>
+        <div class="arch-name">istmat.org &amp; docs.historyrussia.org — online document libraries</div>
+        <p>Two free Russian-language portals hosting the full texts of the major document series, including all volumes of Golod v SSSR 1929–1934 — the fastest way to read Russian archival famine documents without visiting Moscow. <a class="doclink" href="https://istmat.org/node/32514">istmat.org</a> · <a class="doclink" href="https://docs.historyrussia.org">docs.historyrussia.org</a></p>
+      </li>
+      <li>
+        <div class="arch-name">Hoover Institution Library &amp; Archives, Stanford</div>
+        <p>Holds the "Archives of the Soviet communist party and Soviet state" microfilm collection — filmed finding aids and holdings of GARF and RGASPI (1903–1991) — plus famine-related émigré collections such as the Miron Dolot papers. <a class="doclink" href="https://guides.hoover.org/his24n">Research guide</a></p>
+      </li>
+      <li>
+        <div class="arch-name">TsDAHO — Central State Archive of Public Organizations of Ukraine, Kyiv</div>
+        <p>The Communist Party of Ukraine records. A 158-reel microfilm edition of its Holodomor holdings (directives, resolutions, correspondence, citizens' letters) was published by Gale / Primary Source Microfilm. Online: <a class="doclink" href="https://tsdahou.archives.gov.ua">tsdahou.archives.gov.ua</a></p>
+      </li>
+      <li>
+        <div class="arch-name">HDA SBU — Sectoral State Archive of the Security Service of Ukraine</div>
+        <p>Declassified GPU/OGPU secret-police files: surveillance reports, border-blockade records, mortality reporting.</p>
+      </li>
+      <li>
+        <div class="arch-name">National Museum of the Holodomor-Genocide, Kyiv</div>
+        <p>Digitised documents, testimony collections, and the historical overview linked above. <a class="doclink" href="https://holodomormuseum.org.ua/en/">holodomormuseum.org.ua</a></p>
+      </li>
+      <li>
+        <div class="arch-name">Connecticut Holodomor Committee — primary sources portal</div>
+        <p>A well-maintained index of published document collections, memoirs, journalism, and photo archives. <a class="doclink" href="https://holodomorct.org/holodomor-information-links/holodomor-primary-sources/">holodomorct.org</a></p>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Compiled with Claude · sources as linked</div>
+    <div>f. 81 · op. 3 · spr. 99</div>
+  </div>
+</footer>
+
+</body>
+</html>
