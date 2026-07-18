@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Korean War, 1945–1953 — A Primary Source Dossier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#e9e7dd;          /* carbon-copy telegraph paper */
+    --paper-deep:#dedbcd;
+    --ink:#22241f;
+    --ink-soft:#4d5044;
+    --rule:#b9b5a3;
+    --sov:#9e2b25;            /* Soviet track — stamp red */
+    --sov-wash:#f3e4e0;
+    --west:#274b6d;           /* Western track — cable blue */
+    --west-wash:#e2e8ee;
+    --meet:#5b5330;           /* joint/meetings — olive drab */
+    --mono:'IBM Plex Mono',monospace;
+    --serif:'PT Serif',Georgia,serif;
+    --disp:'Archivo Narrow',Arial,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--serif);
+    font-size:16.5px;
+    line-height:1.62;
+    background-image:repeating-linear-gradient(0deg, transparent, transparent 27px, rgba(34,36,31,.025) 27px, rgba(34,36,31,.025) 28px);
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:0 22px}
+  a{color:inherit}
+
+  /* ============ MASTHEAD ============ */
+  header.mast{border-bottom:3px double var(--ink);padding:46px 0 30px;background:var(--paper-deep)}
+  .routing{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:22px}
+  .routing b{color:var(--ink);font-weight:600}
+  h1{font-family:var(--disp);font-weight:700;font-size:clamp(30px,5.4vw,52px);line-height:1.04;text-transform:uppercase;letter-spacing:.015em}
+  h1 .thin{font-weight:500;color:var(--ink-soft)}
+  .deck{margin-top:16px;max-width:640px;font-size:17px;color:var(--ink-soft)}
+  .stamps{margin-top:24px;display:flex;gap:12px;flex-wrap:wrap}
+  .stamp{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.14em;padding:5px 12px;border:2px solid;transform:rotate(-1.2deg)}
+  .stamp.sov{color:var(--sov);border-color:var(--sov)}
+  .stamp.west{color:var(--west);border-color:var(--west);transform:rotate(.8deg)}
+
+  /* ============ NAV ============ */
+  nav{position:sticky;top:0;z-index:50;background:var(--ink);border-bottom:1px solid #000}
+  nav .wrap{display:flex;flex-wrap:wrap;gap:0}
+  nav a{font-family:var(--mono);font-size:11px;letter-spacing:.09em;color:#cfcdc0;text-decoration:none;padding:11px 14px;border-right:1px solid rgba(255,255,255,.12)}
+  nav a:first-child{border-left:1px solid rgba(255,255,255,.12)}
+  nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;outline:none}
+
+  /* ============ SECTIONS ============ */
+  section{padding:52px 0 22px}
+  .sec-head{display:flex;align-items:baseline;gap:16px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:10px}
+  .sec-no{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--ink-soft)}
+  h2{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(21px,3vw,28px);letter-spacing:.02em}
+  .sec-intro{max-width:700px;color:var(--ink-soft);margin:14px 0 30px;font-size:15.5px}
+  h3.sub{font-family:var(--disp);font-weight:600;text-transform:uppercase;letter-spacing:.05em;font-size:15px;margin:34px 0 14px;color:var(--ink)}
+  h3.sub::before{content:"§ ";color:var(--ink-soft)}
+
+  /* ============ TIMELINE ============ */
+  .tl{position:relative;margin:10px 0 20px;padding-left:0}
+  .tl-row{display:grid;grid-template-columns:96px 14px 1fr;gap:0 14px;position:relative}
+  .tl-row + .tl-row{margin-top:2px}
+  .tl-date{font-family:var(--mono);font-size:12px;font-weight:600;text-align:right;padding-top:10px;color:var(--ink)}
+  .tl-spine{position:relative}
+  .tl-spine::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:var(--rule)}
+  .tl-dot{position:absolute;left:1px;top:15px;width:12px;height:12px;border-radius:50%;border:2.5px solid var(--paper);z-index:1}
+  .tl-row.sov .tl-dot{background:var(--sov)}
+  .tl-row.west .tl-dot{background:var(--west)}
+  .tl-row.meet .tl-dot{background:var(--meet)}
+  .tl-body{padding:8px 0 16px}
+  .tl-track{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.13em;text-transform:uppercase}
+  .tl-row.sov .tl-track{color:var(--sov)}
+  .tl-row.west .tl-track{color:var(--west)}
+  .tl-row.meet .tl-track{color:var(--meet)}
+  .tl-body p{font-size:15px;margin-top:2px}
+
+  /* ============ DOCUMENT CARDS (the signature) ============ */
+  .doc{background:#f2f0e7;border:1px solid var(--rule);margin:0 0 22px;box-shadow:2px 3px 0 rgba(34,36,31,.10)}
+  .doc-route{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;padding:9px 16px;border-bottom:1px solid var(--rule);color:var(--ink-soft)}
+  .doc-route b{color:var(--ink);font-weight:600}
+  .chip{font-size:10px;font-weight:600;letter-spacing:.12em;padding:2px 8px;color:#fff;margin-left:auto;white-space:nowrap}
+  .doc.sov{border-left:4px solid var(--sov)}
+  .doc.west{border-left:4px solid var(--west)}
+  .doc.meet{border-left:4px solid var(--meet)}
+  .doc.sov .chip{background:var(--sov)}
+  .doc.west .chip{background:var(--west)}
+  .doc.meet .chip{background:var(--meet)}
+  .doc-main{padding:15px 18px 17px}
+  .doc-title{font-family:var(--disp);font-weight:700;font-size:18.5px;line-height:1.2}
+  .doc-title a{text-decoration:none;border-bottom:2px solid transparent}
+  .doc.sov .doc-title a:hover,.doc.sov .doc-title a:focus-visible{border-bottom-color:var(--sov);outline:none}
+  .doc.west .doc-title a:hover,.doc.west .doc-title a:focus-visible{border-bottom-color:var(--west);outline:none}
+  .doc.meet .doc-title a:hover,.doc.meet .doc-title a:focus-visible{border-bottom-color:var(--meet);outline:none}
+  .doc-main p{font-size:15px;margin-top:8px}
+  .doc-quote{font-style:italic;border-left:3px solid var(--rule);padding:2px 0 2px 14px;margin-top:10px;color:var(--ink-soft);font-size:15px}
+  .doc-foot{font-family:var(--mono);font-size:11px;color:var(--ink-soft);padding:8px 18px 11px;border-top:1px dashed var(--rule);display:flex;flex-wrap:wrap;gap:4px 20px}
+  .doc-foot a{color:var(--ink);font-weight:500;text-decoration-thickness:1px;text-underline-offset:3px}
+  .doc-foot a:hover{background:var(--ink);color:var(--paper);text-decoration:none}
+
+  /* ============ MEETING TABLE ============ */
+  .meet-table{width:100%;border-collapse:collapse;font-size:14.5px;margin:6px 0 24px}
+  .meet-table th{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-align:left;border-bottom:2px solid var(--ink);padding:8px 10px 8px 0;color:var(--ink-soft)}
+  .meet-table td{border-bottom:1px solid var(--rule);padding:10px 10px 10px 0;vertical-align:top}
+  .meet-table td:first-child{font-family:var(--mono);font-size:12.5px;white-space:nowrap;font-weight:500}
+  .tag{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.1em;padding:1px 7px;color:#fff;white-space:nowrap}
+  .tag.sov{background:var(--sov)} .tag.west{background:var(--west)} .tag.meet{background:var(--meet)}
+
+  /* ============ ARCHIVES & READING ============ */
+  .arch-list{list-style:none}
+  .arch-list li{border-bottom:1px solid var(--rule);padding:15px 0}
+  .arch-name{font-family:var(--disp);font-weight:700;font-size:17px;text-transform:uppercase;letter-spacing:.02em}
+  .arch-list p{font-size:15px;color:var(--ink-soft);margin-top:4px}
+  .arch-list a{color:var(--ink);font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px}
+  .arch-list a:hover{background:var(--ink);color:var(--paper);text-decoration:none}
+
+  .note{background:var(--paper-deep);border:1px solid var(--rule);border-left:4px solid var(--ink);padding:16px 18px;font-size:15px;margin:26px 0}
+  .note b{font-family:var(--disp);text-transform:uppercase;letter-spacing:.04em;font-size:14px}
+
+  footer{border-top:3px double var(--ink);margin-top:60px;padding:22px 0 46px;background:var(--paper-deep)}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-family:var(--mono);font-size:11.5px;color:var(--ink-soft)}
+
+  @media(max-width:640px){
+    .tl-row{grid-template-columns:70px 14px 1fr;gap:0 10px}
+    .tl-date{font-size:10.5px}
+    .chip{margin-left:0}
+    .meet-table th:nth-child(4),.meet-table td:nth-child(4){display:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="routing">
+      <span>FILE&nbsp;<b>KOR/1945–1953</b></span>
+      <span>SERIES&nbsp;<b>PRIMARY SOURCE DOSSIERS · II</b></span>
+      <span>COMPILED&nbsp;<b>18.VII.1950+76</b></span>
+    </div>
+    <h1>The Korean War<br><span class="thin">Approval in Moscow · Response in Washington</span></h1>
+    <p class="deck">A referenced index of the declassified record: the ciphered telegrams by which Stalin authorised Kim Il-sung's invasion, and the meetings and resolutions by which the United States and the United Nations answered it. Every card links to the full text.</p>
+    <div class="stamps">
+      <span class="stamp sov">СОВ. СЕКРЕТНО · КОПИРОВАНИЕ ВОСПРЕЩАЕТСЯ</span>
+      <span class="stamp west">TOP SECRET · DECLASSIFIED</span>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a href="#timeline">I. Timeline</a>
+    <a href="#approval">II. The approval chain</a>
+    <a href="#west">III. The Western response</a>
+    <a href="#germ">IV. Germ-warfare file</a>
+    <a href="#meetings">V. Meetings register</a>
+    <a href="#archives">VI. Archives</a>
+    <a href="#reading">VII. Scholarship</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ==================== I. TIMELINE ==================== -->
+<section id="timeline">
+  <div class="sec-head"><span class="sec-no">SECTION I</span><h2>Two tracks to war, 1945–1953</h2></div>
+  <p class="sec-intro">Red entries follow the Moscow–Pyongyang–Beijing track; blue entries follow the Washington–UN track; olive entries mark direct meetings and negotiations. The sequence itself is the evidence most argued over by historians.</p>
+
+  <div class="tl">
+    <div class="tl-row meet"><div class="tl-date">AUG 1945</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Division</span><p>Japan surrenders. The US proposes, and the USSR accepts, a temporary division of Korea at the 38th parallel for receiving the Japanese surrender — a line drawn overnight by two American colonels.</p></div></div>
+    <div class="tl-row meet"><div class="tl-date">1946–47</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Failed diplomacy</span><p>The US–Soviet Joint Commission, created at the December 1945 Moscow Conference of Foreign Ministers to form a unified Korean government, deadlocks and collapses. The US refers Korea to the UN.</p></div></div>
+    <div class="tl-row sov"><div class="tl-date">SEP 1948</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Moscow · Pyongyang</span><p>The DPRK is proclaimed in the north under Kim Il-sung, following the ROK's establishment in the south (August). Soviet forces withdraw by year's end, leaving advisors and heavy equipment.</p></div></div>
+    <div class="tl-row west"><div class="tl-date">JUN 1949</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Washington</span><p>The last US combat forces leave South Korea; the KMAG advisory group of c. 500 remains. Washington denies Rhee tanks and combat aircraft, fearing he will march north.</p></div></div>
+    <div class="tl-row sov"><div class="tl-date">SEP 1949</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Moscow</span><p>The Soviet Politburo <em>rejects</em> Kim Il-sung's proposal for offensive operations against the South (24 September decision) — the army is unready and American intervention is feared.</p></div></div>
+    <div class="tl-row sov"><div class="tl-date">OCT 1949</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Beijing</span><p>Mao proclaims the People's Republic of China. The strategic balance in Asia shifts; the USSR has tested its atomic bomb in August.</p></div></div>
+    <div class="tl-row west"><div class="tl-date">12 JAN 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Washington</span><p>Secretary of State Acheson's National Press Club speech places the US "defensive perimeter" through Japan, the Ryukyus and the Philippines — conspicuously omitting Korea and Taiwan.</p></div></div>
+    <div class="tl-row sov"><div class="tl-date">30 JAN 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Moscow → Pyongyang</span><p><strong>The pivot.</strong> Stalin cables Ambassador Shtykov that he is now ready to help Kim in "this matter" and to receive him — reversing a year of refusals. See Document 2 below.</p></div></div>
+    <div class="tl-row sov"><div class="tl-date">MAR–APR 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Moscow</span><p>Kim Il-sung and Pak Heon-yeong visit Moscow in secret (30 March – 25 April); three meetings with Stalin. Stalin approves the invasion plan on condition Mao concurs.</p></div></div>
+    <div class="tl-row sov"><div class="tl-date">13–16 MAY 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Beijing</span><p>Kim visits Mao. Stalin's 14 May "Filippov" cable confirms to Beijing that Moscow has agreed, but leaves the final decision to the Chinese and Korean comrades. Mao assents.</p></div></div>
+    <div class="tl-row sov"><div class="tl-date">25 JUN 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">The invasion</span><p>The Korean People's Army crosses the 38th parallel at dawn behind a Soviet-drafted operational plan. Seoul falls on 28 June.</p></div></div>
+    <div class="tl-row west"><div class="tl-date">25 JUN 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">New York · Washington</span><p>UN Security Council Resolution 82 demands withdrawal — passed 9–0 because the USSR is boycotting the Council. The first Blair House meeting convenes that evening in Washington.</p></div></div>
+    <div class="tl-row west"><div class="tl-date">27 JUN 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">New York · Washington</span><p>Truman publicly commits US air and naval forces and interposes the Seventh Fleet in the Taiwan Strait; Resolution 83 recommends members assist the ROK. Ground troops follow on 30 June.</p></div></div>
+    <div class="tl-row west"><div class="tl-date">7 JUL 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">New York</span><p>Resolution 84 creates the UN Command under a US-designated commander. MacArthur is appointed the next day. Sixteen nations eventually send combat forces.</p></div></div>
+    <div class="tl-row west"><div class="tl-date">15 SEP 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Inchon</span><p>MacArthur's landing reverses the war. NSC-81/1 (approved 11 September) has already authorised operations north of the parallel under conditions; UN forces cross on 7 October.</p></div></div>
+    <div class="tl-row sov"><div class="tl-date">1–5 OCT 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Moscow → Beijing</span><p>Kim begs for salvation; Stalin's "Filippov" cables press Mao to intervene. After a wrenching Politburo debate, Chinese "People's Volunteers" cross the Yalu from 19 October.</p></div></div>
+    <div class="tl-row meet"><div class="tl-date">15 OCT 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Wake Island</span><p>Truman meets MacArthur, who assures him China will not intervene in force — weeks before the Chinese offensive shatters the UN advance.</p></div></div>
+    <div class="tl-row meet"><div class="tl-date">DEC 1950</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Washington</span><p>Truman–Attlee talks: after Truman's press-conference remark that use of the atomic bomb was under consideration, the British Prime Minister flies to Washington to urge restraint.</p></div></div>
+    <div class="tl-row west"><div class="tl-date">11 APR 1951</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Washington</span><p>Truman relieves MacArthur of all commands after his public demands for escalation against China — the defining assertion of civilian control over the military.</p></div></div>
+    <div class="tl-row meet"><div class="tl-date">JUL 1951</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Kaesong → Panmunjom</span><p>Armistice negotiations open. They will consume two years, deadlocked above all on non-forcible repatriation of prisoners, while the front congeals into trench warfare.</p></div></div>
+    <div class="tl-row sov"><div class="tl-date">5 MAR 1953</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Moscow</span><p>Stalin dies. Within weeks the Soviet leadership signals to Beijing and Pyongyang that the war should be ended.</p></div></div>
+    <div class="tl-row meet"><div class="tl-date">27 JUL 1953</div><div class="tl-spine"><span class="tl-dot"></span></div><div class="tl-body"><span class="tl-track">Panmunjom</span><p>The Armistice Agreement is signed; the DMZ is fixed close to the original parallel. No peace treaty follows. Roughly three million people are dead, the majority Korean civilians.</p></div></div>
+  </div>
+</section>
+
+<!-- ==================== II. SOVIET APPROVAL CHAIN ==================== -->
+<section id="approval">
+  <div class="sec-head"><span class="sec-no">SECTION II</span><h2>The approval chain — Soviet documents</h2></div>
+  <p class="sec-intro">The core file is Stalin's personal correspondence fond — APRF f. 45, op. 1, dd. 331 &amp; 346–348 — with parallel copies in the Foreign Ministry archive (AVPRF). Released in stages from 1994, translated by the Cold War International History Project. Documents are ordered as the decision unfolded.</p>
+
+  <article class="doc sov">
+    <div class="doc-route"><span>FROM <b>MOSCOW (POLITBURO)</b></span><span>RE <b>PYONGYANG</b></span><span>24 SEP 1949</span><span class="chip">REFUSAL</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitalarchive.wilsoncenter.org/topics/korean-war-origins-1945-1950">1 · Politburo decision rejecting Kim's Ongjin attack proposal</a></div>
+      <p>Through 1949 Kim repeatedly seeks Soviet sanction for offensive action. The Politburo's September decision, relayed through Shtykov, refuses: the KPA is not ready, the southern partisan movement is too weak, and an attack risks giving the Americans grounds for intervention. This document is the baseline proving that the invasion could not proceed without Moscow — and, for a year, did not.</p>
+    </div>
+    <div class="doc-foot"><span>AVPRF · CWIHP translation</span><a href="https://digitalarchive.wilsoncenter.org/topics/korean-war-origins-1945-1950">Full collection →</a></div>
+  </article>
+
+  <article class="doc sov">
+    <div class="doc-route"><span>FROM <b>PYONGYANG (SHTYKOV)</b></span><span>TO <b>VYSHINSKY</b></span><span>19 JAN 1950</span><span class="chip">CIPHERED</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitalarchive.wilsoncenter.org/topics/korean-war-origins-1945-1950">2a · Shtykov reports Kim's plea at the Chinese embassy reception</a></div>
+      <p>Ambassador Shtykov describes Kim, animated after a diplomatic dinner, pressing for a meeting with Stalin about the liberation of the South, complaining that he cannot begin an attack without Comrade Stalin's permission, and floating the Ongjin option again. The telegram that provoked Stalin's change of course.</p>
+    </div>
+    <div class="doc-foot"><span>AVPRF f. 059a, op. 5a, d. 3, p. 11</span><a href="https://digitalarchive.wilsoncenter.org/topics/korean-war-origins-1945-1950">Full text →</a></div>
+  </article>
+
+  <article class="doc sov">
+    <div class="doc-route"><span>FROM <b>STALIN</b></span><span>TO <b>SHTYKOV / KIM IL-SUNG</b></span><span>30 JAN 1950</span><span class="chip">THE GREEN LIGHT</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitalarchive.wilsoncenter.org/document/telegram-stalin-shtykov-0">2b · Stalin to Shtykov — the pivotal telegram</a></div>
+      <p>Stalin's reply reverses a year of refusals: he understands Kim's dissatisfaction, but so large a matter demands preparation so that risk is minimised; he is ready to receive Kim and to help him. Historians across the spectrum treat this cable as the moment of decision in principle. A second, more prosaic message of the same date asks Korea to supply the USSR with lead — the two matters travelled together.</p>
+      <p class="doc-quote">"…such a large matter… needs large preparation."</p>
+    </div>
+    <div class="doc-foot"><span>AVP RF f. 059a, op. 5a, d. 3, p. 11, l. 92 · RGASPI f. 558, op. 11, d. 346</span><a href="https://digitalarchive.wilsoncenter.org/document/telegram-stalin-shtykov-0">Full text →</a></div>
+  </article>
+
+  <article class="doc sov">
+    <div class="doc-route"><span>FROM <b>VYSHINSKY</b></span><span>TO <b>SHTYKOV</b></span><span>9 FEB 1950</span><span class="chip">LOGISTICS</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://www.wilsoncenter.org/blog-post/new-korean-war-documents-digitalarchiveorg">3 · Foreign Minister Vyshinsky: Kim's requests are granted</a></div>
+      <p>Outgoing telegram no. 2429 relays Moscow's approval of the full list of what Kim had requested. Read together with the arms-supply traffic — Pyongyang's application for military-technical equipment on the order of 120–150 million rubles to fully equip the people's army (reported by Shtykov to Vyshinsky, 9 March 1950) — it documents the material build-up that made the June invasion possible: T-34s, artillery, aircraft, ammunition, advisors.</p>
+    </div>
+    <div class="doc-foot"><span>AVPRF · CWIHP</span><a href="https://digitalarchive.wilsoncenter.org/document/telegram-shtykov-vyshinsky">Arms request, 9 Mar →</a><a href="https://www.wilsoncenter.org/blog-post/new-korean-war-documents-digitalarchiveorg">Document list →</a></div>
+  </article>
+
+  <article class="doc sov">
+    <div class="doc-route"><span><b>MOSCOW</b></span><span>KIM · PAK · STALIN</span><span>30 MAR – 25 APR 1950</span><span class="chip">THE MEETINGS</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitalarchive.wilsoncenter.org/document/record-conversation-cde-stalin-kim-il-sung-and-pak-heon-yeong">4 · The April 1950 Moscow conversations — approval in substance</a></div>
+      <p>Kim's secret month in Moscow produced three meetings with Stalin. No verbatim transcript has been released; the record rests on (a) the International Department's report on Kim Il-sung's visit to the USSR, 30 March – 25 April 1950, (b) a released record of a Stalin–Kim–Pak conversation, and (c) the reconstruction by Evgueni Bajanov from privileged APRF access. Per these sources: Stalin cites the changed international situation (China won, the Soviet bomb, perceived American reluctance); Kim argues the US will not intervene and the war will be won before it can; Stalin approves — but tells Kim that if he gets kicked in the teeth, Moscow will not lift a finger, and he must rely on Mao. Final approval of the operational plan is given, timing left to Pyongyang.</p>
+    </div>
+    <div class="doc-foot"><span>APRF f. 45, op. 1, dd. 346–347 · Int'l Dept report, APRF</span><a href="https://digitalarchive.wilsoncenter.org/document/record-conversation-cde-stalin-kim-il-sung-and-pak-heon-yeong">Conversation record →</a></div>
+  </article>
+
+  <article class="doc sov">
+    <div class="doc-route"><span>FROM <b>FILIPPOV [STALIN]</b></span><span>TO <b>MAO ZEDONG (VIA ROSHCHIN)</b></span><span>14 MAY 1950</span><span class="chip">CONFIRMATION</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitalarchive.wilsoncenter.org/topics/korean-war-origins-1945-1950">5 · The "Filippov" telegram — Stalin informs Mao</a></div>
+      <p>With Kim in Beijing seeking Mao's blessing, Mao asks Moscow to confirm what Kim claims. Stalin, under his telegraphic pseudonym, replies that in view of the changed international situation he agreed with the Koreans' proposal to move toward reunification — while stipulating that the question must finally be decided by the Chinese and Korean comrades jointly, and postponed if Beijing objects. The cable that binds all three capitals to the decision. Mao gives his consent on 15 May. Related traffic: Stalin's 3 May cable to Mao (no. 2220) promising the requested aviation and naval equipment.</p>
+    </div>
+    <div class="doc-foot"><span>APRF f. 45, op. 1, d. 331 · CWIHP Bulletin 4</span><a href="https://digitalarchive.wilsoncenter.org/topics/korean-war-origins-1945-1950">Full collection →</a></div>
+  </article>
+
+  <article class="doc sov">
+    <div class="doc-route"><span><b>PYONGYANG ↔ MOSCOW</b></span><span>MAY – JUN 1950</span><span class="chip">EXECUTION</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitalarchive.wilsoncenter.org/topics/korean-war-origins-1945-1950">6 · Invasion-eve traffic: the Soviet-drafted plan</a></div>
+      <p>Shtykov's late-May and June telegrams report the work of the Soviet advisor group under Lt. Gen. Vasiliev drafting the operational ("preemptive strike") plan, Kim's request to move the attack date, and — on 26 June — the first war report from Pyongyang. The distribution lists on the wartime cables (copies to Stalin, Molotov, Malenkov, Beria, Mikoyan, Kaganovich, Bulganin) show the entire Soviet leadership read into the war's management.</p>
+    </div>
+    <div class="doc-foot"><span>APRF f. 45, op. 1, d. 346–348 · AVPRF</span><a href="https://digitalarchive.wilsoncenter.org/topics/korean-war-origins-1945-1950">Full collection →</a></div>
+  </article>
+
+  <article class="doc sov">
+    <div class="doc-route"><span>FROM <b>FILIPPOV [STALIN]</b></span><span>TO <b>MAO / KIM</b></span><span>OCT 1950</span><span class="chip">ESCALATION</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitalarchive.wilsoncenter.org/document/telegram-kim-il-sung-stalin-shtykov-0">7 · The October crisis: Kim's plea and Stalin's pressure on Mao</a></div>
+      <p>After Inchon, the file turns desperate. Kim's letters to Stalin (29 September, 9 October — the latter asking that Soviet Koreans be trained for the army given the American presence) beg for direct assistance. Stalin's cables to Mao of 1 and 5 October press China to send troops, arguing the USSR and China together need not fear war with America; his blunt follow-ups contemplate Kim evacuating to Manchuria if China stays out. The exchange that produced the Chinese intervention — and kept Soviet forces formally out of it.</p>
+    </div>
+    <div class="doc-foot"><span>APRF f. 45, op. 1, dd. 331, 334, 347</span><a href="https://digitalarchive.wilsoncenter.org/document/telegram-kim-il-sung-stalin-shtykov-0">Kim to Stalin, 9 Oct →</a></div>
+  </article>
+
+  <div class="note"><b>Caveat on the file.</b> The APRF is a closed presidential archive; scholars work from the tranches selectively declassified in 1994–95 (partly a gift from Yeltsin to Seoul), not open-stacks access. No verbatim transcript of the April 1950 Stalin–Kim meetings has surfaced. The surrounding telegram traffic is, however, internally consistent, corroborated by Chinese sources and participant memoirs, and accepted across the historiographical spectrum — including by revisionists who contest its interpretation rather than its authenticity.</div>
+</section>
+
+<!-- ==================== III. WESTERN RESPONSE ==================== -->
+<section id="west">
+  <div class="sec-head"><span class="sec-no">SECTION III</span><h2>The Western response — documents &amp; meetings</h2></div>
+  <p class="sec-intro">The American record is fully published: the <em>Foreign Relations of the United States</em> (FRUS) 1950 Korea volume prints the Blair House minutes, NSC papers and cable traffic verbatim, free online; the Truman Library holds the White House files; UN resolutions are on the UN Digital Library.</p>
+
+  <article class="doc west">
+    <div class="doc-route"><span><b>WASHINGTON</b></span><span>NATIONAL PRESS CLUB</span><span>12 JAN 1950</span><span class="chip">CONTEXT</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://www.trumanlibrary.gov/library/online-collections/korea-prelude">8 · Acheson's "defensive perimeter" speech</a></div>
+      <p>The Secretary of State's address, "Crisis in Asia," draws the American defense line through the Aleutians, Japan, the Ryukyus and the Philippines — leaving Korea outside it, dependent on its own resistance and "the commitments of the entire civilized world under the Charter of the United Nations." Whether it invited the attack is debated; that Stalin's calculus in early 1950 rested on expected American abstention is documented in Section II. Text in the Department of State Bulletin (23 Jan 1950); context documents in the Truman Library's "Prelude" collection.</p>
+    </div>
+    <div class="doc-foot"><span>Dept. of State Bulletin XXII/551</span><a href="https://www.trumanlibrary.gov/library/online-collections/korea-prelude">Truman Library collection →</a></div>
+  </article>
+
+  <article class="doc west">
+    <div class="doc-route"><span><b>WASHINGTON (NSC)</b></span><span>APR 1950</span><span class="chip">STRATEGY</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://history.state.gov/historicaldocuments/frus1950v01">9 · NSC-68 — "United States Objectives and Programs for National Security"</a></div>
+      <p>Drafted under Paul Nitze and delivered to Truman on 14 April 1950, NSC-68 called for a massive rearmament to meet Soviet power — and sat unapproved as politically impossible until the invasion made it policy (formally approved as NSC-68/2, 30 September 1950). US defense spending roughly tripled. The founding document of militarised containment; full text in FRUS 1950, vol. I.</p>
+    </div>
+    <div class="doc-foot"><span>FRUS 1950 vol. I · Truman Papers, PSF</span><a href="https://history.state.gov/historicaldocuments/frus1950v01">FRUS 1950 vol. I →</a></div>
+  </article>
+
+  <article class="doc meet">
+    <div class="doc-route"><span><b>BLAIR HOUSE, WASHINGTON</b></span><span>25–26 JUN 1950</span><span class="chip">DECISION</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://history.state.gov/historicaldocuments/frus1950v07">10 · The Blair House meetings — memoranda of conversation</a></div>
+      <p>Truman, flown back from Independence, meets Acheson, Johnson, the service secretaries and the Joint Chiefs on the evenings of 25 and 26 June. The minutes (Philip Jessup's memoranda, printed in FRUS 1950 vol. VII) record the escalating decisions: supply the ROK, use air and naval power below the parallel, neutralise the Taiwan Strait, and take the matter through the UN. The 30 June morning teleconference and meetings add ground troops after MacArthur's report from the Han River. These are the closest American equivalent to the Kremlin file in Section II — decision-making captured in real time.</p>
+    </div>
+    <div class="doc-foot"><span>FRUS 1950 vol. VII, docs of 25–30 June</span><a href="https://history.state.gov/historicaldocuments/frus1950v07">FRUS 1950 vol. VII (Korea) →</a></div>
+  </article>
+
+  <article class="doc west">
+    <div class="doc-route"><span><b>UN SECURITY COUNCIL, LAKE SUCCESS</b></span><span>25 JUN – 7 JUL 1950</span><span class="chip">MANDATE</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitallibrary.un.org">11 · Security Council Resolutions 82, 83 and 84</a></div>
+      <p>Res. 82 (25 June) determines a breach of the peace and demands North Korean withdrawal; Res. 83 (27 June) recommends that members furnish assistance to repel the attack; Res. 84 (7 July) places forces under a unified command led by the United States. All three passed only because the Soviet delegate was boycotting the Council over Chinese representation — Moscow's costliest procedural blunder. Trygve Lie's telegram conveying Res. 82 to Moscow, and Gromyko's drafted reply, are in the Soviet file too (Section II collection). Texts: UN Digital Library (search S/RES/82–84 (1950)) or via undocs.org.</p>
+    </div>
+    <div class="doc-foot"><span>S/RES/82, 83, 84 (1950)</span><a href="https://digitallibrary.un.org">UN Digital Library →</a></div>
+  </article>
+
+  <article class="doc west">
+    <div class="doc-route"><span>FROM <b>PRESIDENT TRUMAN</b></span><span>27 JUN 1950</span><span class="chip">PUBLIC</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://www.trumanlibrary.gov/library/online-collections/korean-war-and-its-origins">12 · Truman's statement on Korea</a></div>
+      <p>The public announcement of intervention: air and naval support for the ROK, the Seventh Fleet to the Taiwan Strait, accelerated aid to the Philippines and to the French in Indochina. Committed as a UN "police action," without a congressional declaration of war — a precedent argued about ever since. The statement, White House drafts, public correspondence and NSC meeting files are in the Truman Library's online Korean War collection.</p>
+    </div>
+    <div class="doc-foot"><span>Truman Papers, official file</span><a href="https://www.trumanlibrary.gov/library/online-collections/korean-war-and-its-origins">Truman Library collection →</a></div>
+  </article>
+
+  <article class="doc west">
+    <div class="doc-route"><span><b>WASHINGTON (NSC)</b></span><span>SEP 1950</span><span class="chip">ROLLBACK</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://history.state.gov/historicaldocuments/frus1950v07">13 · NSC-81/1 — crossing the parallel</a></div>
+      <p>Report to the NSC on "United States Courses of Action with Respect to Korea" (NSC-81, 1 September; approved as 81/1 on 11 September): authorises ground operations north of the 38th parallel to destroy the KPA, provided neither Soviet nor Chinese forces have entered and with restrictions near the Yalu — restrictions that eroded in October. The document that converted containment into rollback, and the hinge of the war's second catastrophe. In FRUS 1950 vol. VII and the Truman Library NSC meeting files.</p>
+    </div>
+    <div class="doc-foot"><span>NSC-81 series · FRUS 1950 vol. VII</span><a href="https://history.state.gov/historicaldocuments/frus1950v07">FRUS 1950 vol. VII →</a></div>
+  </article>
+
+  <article class="doc meet">
+    <div class="doc-route"><span><b>WAKE ISLAND</b></span><span>TRUMAN · MACARTHUR</span><span>15 OCT 1950</span><span class="chip">CONFERENCE</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://history.state.gov/historicaldocuments/frus1950v07">14 · The Wake Island conference — substance of statements</a></div>
+      <p>Truman's only wartime meeting with his theatre commander. The compiled record ("Substance of Statements Made at Wake Island Conference," printed in FRUS from the notes of participants including Vernice Anderson's contemporaneous transcript) preserves MacArthur's assurances that formal resistance would end by Thanksgiving and that Chinese intervention, if attempted, would be slaughtered from the air. Central evidence in the later Senate hearings on his dismissal.</p>
+    </div>
+    <div class="doc-foot"><span>FRUS 1950 vol. VII · Truman Papers, PSF</span><a href="https://history.state.gov/historicaldocuments/frus1950v07">FRUS 1950 vol. VII →</a></div>
+  </article>
+
+  <article class="doc meet">
+    <div class="doc-route"><span><b>WASHINGTON</b></span><span>TRUMAN · ATTLEE</span><span>4–8 DEC 1950</span><span class="chip">ALLIED CRISIS</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://history.state.gov/historicaldocuments/frus1950v07">15 · The Truman–Attlee talks</a></div>
+      <p>Six meetings held at the depth of the post-Chosin crisis, after Truman's 30 November press conference implied the atomic bomb was under active consideration. The memoranda of conversation (FRUS 1950 vols. III and VII) record British alarm, debate over widening the war against China versus holding in Korea, and the communiqué's assurance of consultation — the sharpest allied disagreement of the war, and a key source on nuclear decision-making.</p>
+    </div>
+    <div class="doc-foot"><span>FRUS 1950 vols. III &amp; VII</span><a href="https://history.state.gov/historicaldocuments/frus1950v07">FRUS 1950 vol. VII →</a></div>
+  </article>
+
+  <article class="doc west">
+    <div class="doc-route"><span><b>WASHINGTON</b></span><span>APR–MAY 1951</span><span class="chip">CIVIL–MILITARY</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://www.trumanlibrary.gov/library/online-collections/korean-war-and-its-origins">16 · The MacArthur dismissal file &amp; the MacArthur hearings</a></div>
+      <p>Truman's 11 April 1951 orders relieving MacArthur, the surrounding White House documents (Truman Library), and the Senate Armed Services / Foreign Relations Committees' "Military Situation in the Far East" hearings — where Bradley's line that a wider war with China would be the wrong war, at the wrong place, time and enemy defined administration strategy. The armistice-era diplomacy continues in FRUS 1951 vol. VII and FRUS 1952–54 vol. XV.</p>
+    </div>
+    <div class="doc-foot"><span>Truman Papers · 82nd Cong. hearings</span><a href="https://history.state.gov/historicaldocuments/frus1951v07p1">FRUS 1951 vol. VII →</a></div>
+  </article>
+</section>
+
+<!-- ==================== IV. GERM-WARFARE FILE ==================== -->
+<section id="germ">
+  <div class="sec-head"><span class="sec-no">SECTION IV</span><h2>The germ-warfare allegations — a contested file</h2></div>
+  <p class="sec-intro">From early 1952 the DPRK, the PRC and the USSR charged that US aircraft were dropping insects and pathogens over Korea and Manchuria. Here the archival record splits in two: the evidentiary dossier the accusers assembled at the time, and the Soviet internal papers, surfacing in 1998, that describe the charges as staged. Red entries follow the Moscow–Pyongyang–Beijing track; olive marks the international commission; blue marks the US response. This is the one part of the file where the <em>authenticity</em> of documents — not only their interpretation — is disputed.</p>
+
+  <h3 class="sub">The allegation record, 1951–1952</h3>
+
+  <article class="doc sov">
+    <div class="doc-route"><span>FROM <b>PYONGYANG · BEIJING</b></span><span>TO <b>UN SECURITY COUNCIL</b></span><span>MAY 1951 – FEB 1952</span><span class="chip">THE CHARGE</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitallibrary.un.org">17 · The North Korean and Chinese accusations</a></div>
+      <p>The first charge is made on 8 May 1951, when DPRK Foreign Minister Pak Heon-yeong claims US spreading of smallpox in the North. The mass campaign opens on 22 February 1952 with a fresh Pak statement, followed by Premier Zhou Enlai's protests and a stream of Chinese notes. The material is carried into the UN Security Council through the Soviet delegation as the S/2684 document series (accusations and appeals of June 1952). These are the founding texts of the affair — statements of charge, not proof.</p>
+    </div>
+    <div class="doc-foot"><span>UN docs S/2684 &amp; addenda (1952)</span><a href="https://digitallibrary.un.org">UN Digital Library (search S/2684) →</a></div>
+  </article>
+
+  <article class="doc meet">
+    <div class="doc-route"><span><b>INTERNATIONAL SCIENTIFIC COMMISSION</b></span><span>KOREA · MANCHURIA</span><span>23 JUN – 31 AUG 1952</span><span class="chip">THE ISC REPORT</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitallibrary.un.org/record/618102">18 · The Needham Report</a></div>
+      <p>The <em>Report of the International Scientific Commission for the Investigation of the Facts Concerning Bacterial Warfare in Korea and China</em> (Beijing, 1952): a roughly 60-page summary over some 600 pages of appendices — witness statements, autopsy and laboratory reports, entomological findings. The commission, backed by the World Peace Council and chaired by the Cambridge biochemist and Sinologist Joseph Needham (with members from France, Italy, Sweden, Brazil and the USSR), concluded the charges were substantiated. The report was transmitted to the UN by the Soviet delegation as document S/2802 (1 October 1952). Its central evidentiary weakness, seized on by critics, is that the commission did not perform its own autopsies or cultures but relied on findings supplied by Chinese and Korean scientists.</p>
+    </div>
+    <div class="doc-foot"><span>UN doc S/2802 · full report Beijing 1952</span><a href="https://digitallibrary.un.org/record/618102">UN transmittal (S/2802) →</a></div>
+  </article>
+
+  <article class="doc sov">
+    <div class="doc-route"><span><b>CAPTURED US FLYERS</b></span><span>KOREA / CHINA</span><span>1952 – 53</span><span class="chip">CONFESSIONS</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitalarchive.wilsoncenter.org/document/113747">19 · The airmen's confessions and their retraction</a></div>
+      <p>Thirty-eight captured flyers — including thirty-six USAF officers, most prominently Marine Colonel Frank H. Schwable (statement of 6 December 1952) — confessed to flying bacteriological missions; the handwritten statements of four were appended to the ISC report. On repatriation in 1953 every airman retracted, describing coercion, isolation and indoctrination in captivity. The confessions are thus doubly documented — as communist-side evidence and as the core of the American rebuttal — and cannot be read at face value in either direction.</p>
+      <p class="doc-quote">"…every officer, when first informed that the United States is using bacteriological warfare in Korea, is both shocked and ashamed." — Schwable's confession, later withdrawn.</p>
+    </div>
+    <div class="doc-foot"><span>ISC appendices · US repatriation debriefs, NARA</span><a href="https://digitalarchive.wilsoncenter.org/document/113747">CWIHP BW documents →</a></div>
+  </article>
+
+  <article class="doc west">
+    <div class="doc-route"><span><b>WASHINGTON</b></span><span>US DENIAL &amp; PSYWAR</span><span>1952 – 53</span><span class="chip">RESPONSE</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://history.state.gov/historicaldocuments/frus1952-54v15p1">20 · The US rebuttal — denials, the ICRC offer, and the psywar file</a></div>
+      <p>Washington denied all use, dismissed the confessions as coerced, and pressed for a neutral inquiry by the International Committee of the Red Cross or the WHO — which Beijing and Pyongyang refused in favour of the World Peace Council commission. The internal record is itself contested: a State/psychological-warfare "memorandum of conversation," recovered by FOIA researchers, shows US officials struggling to enlist scientists to refute the ISC — read by skeptics as ordinary counter-propaganda difficulty and by proponents of the charges as something more. Armistice-period diplomacy on the issue runs through FRUS 1952–54 vol. XV.</p>
+    </div>
+    <div class="doc-foot"><span>FRUS 1952–54 vol. XV · FOIA-released psywar memo</span><a href="https://history.state.gov/historicaldocuments/frus1952-54v15p1">FRUS 1952–54 vol. XV →</a></div>
+  </article>
+
+  <h3 class="sub">The fabrication thesis — the 1998 Russian dossier</h3>
+
+  <article class="doc sov">
+    <div class="doc-route"><span>FROM <b>CPSU CENTRAL COMMITTEE</b></span><span>PRESIDENTIAL ARCHIVE</span><span>1952 – 53 / rel. 1998</span><span class="chip">THE DOSSIER</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://digitalarchive.wilsoncenter.org/document/113747">21 · The twelve documents — "deceiving the deceivers"</a></div>
+      <p>In 1998 a set of twelve documents, copied from the closed Presidential Archive (APRF) and passed to the West through a Japanese journalist, was translated by Kathryn Weathersby and published, with analysis by Milton Leitenberg, in <em>CWIHP Bulletin</em> 11. They fall into four kinds: messages from the CPSU Central Committee to Mao or Kim Il-sung; instructions to Soviet ambassadors and officers in Beijing and Pyongyang; their replies reporting conversations; and internal Central Committee memoranda. Read together they indicate that the epidemic zones were simulated and the campaign was a disinformation operation — one memorandum even reproaches Mao for having misled Moscow. A post-Stalin Presidium decision of spring 1953 orders the matter wound up and the responsible Soviet adviser recalled.</p>
+    </div>
+    <div class="doc-foot"><span>APRF, copies · CWIHP Bulletin 11, 176–199 (1998)</span><a href="https://www.wilsoncenter.org/publication/cwihp-bulletin-11">CWIHP Bulletin 11 →</a><a href="https://digitalarchive.wilsoncenter.org/document/113747">Documents →</a></div>
+  </article>
+
+  <article class="doc sov">
+    <div class="doc-route"><span>FROM <b>WU ZHILI</b></span><span>CPV HEALTH DIVISION</span><span>WRITTEN 1997 · PUB. 2013</span><span class="chip">INSIDE ACCOUNT</span></div>
+    <div class="doc-main">
+      <div class="doc-title"><a href="https://www.wilsoncenter.org/publication/cwihp-bulletin-11">22 · The Wu Zhili memoir — "a false alarm"</a></div>
+      <p>Wu Zhili, who directed the health division of the Chinese People's Volunteers in Korea, wrote in 1997 an account — published in the Chinese journal <em>Yanhuang Chunqiu</em> in 2013 — stating that the 1952 germ-warfare emergency was, in his words, a false alarm, and that no case of American bacteriological attack was ever confirmed on the Chinese side. Leitenberg drew on it, alongside a Mao-to-Stalin cable of 21 February 1952 later published by the Russian party archive (RGASPI), in his 2016 study of the Chinese role. Its provenance is Chinese and internal, which is why it weighs heavily in the debate; its interpretation is nonetheless disputed by those who defend the original charges.</p>
+    </div>
+    <div class="doc-foot"><span>Yanhuang Chunqiu (2013) · Leitenberg, CWIHP WP 78 (2016)</span><a href="https://www.wilsoncenter.org/sites/default/files/media/documents/publication/cwihp_wp_78_china_false_bw_allegations_korean_war_march_16.pdf">Leitenberg Working Paper 78 →</a></div>
+  </article>
+
+  <div class="note"><b>Caveat on the file.</b> This dispute turns on provenance as much as content. The twelve 1998 documents are photocopies of uncertain chain of custody: they carry no seals, stamps, signatures or archival citations, and the Presidential Archive has never formally released the originals — grounds on which Endicott, Hagerman and Thomas Powell argue they could be later forgeries planted by an interested party. Weathersby and Leitenberg answer that three former Soviet officials independently vouched for the materials in 1990, that their interlocking bureaucratic detail is hard to fake, and that the Wu Zhili account corroborates them from the Chinese side. The weight of post-archival Cold War scholarship treats the charges as a fabricated propaganda campaign; a committed minority continues to hold that limited US biological attacks did occur — noting that Washington destroyed much of its own early-1950s BW documentation, so American silence proves little either way. The materials below are indexed so a reader can weigh both bodies of evidence directly.</div>
+</section>
+
+<!-- ==================== V. MEETINGS REGISTER ==================== -->
+<section id="meetings">
+  <div class="sec-head"><span class="sec-no">SECTION V</span><h2>Meetings register, 1945–1953</h2></div>
+  <p class="sec-intro">The principal face-to-face decision points on both sides, with the record that survives of each.</p>
+  <table class="meet-table">
+    <thead><tr><th>Date</th><th>Track</th><th>Meeting</th><th>Surviving record</th></tr></thead>
+    <tbody>
+      <tr><td>DEC 1945</td><td><span class="tag meet">JOINT</span></td><td>Moscow Conference of Foreign Ministers — trusteeship plan for Korea; creates the US–Soviet Joint Commission</td><td>Conference communiqué; FRUS 1945 vol. VI</td></tr>
+      <tr><td>1946–47</td><td><span class="tag meet">JOINT</span></td><td>US–Soviet Joint Commission sessions, Seoul — deadlock and collapse</td><td>FRUS 1946–47; Soviet MFA files</td></tr>
+      <tr><td>MAR 1949</td><td><span class="tag sov">SOV</span></td><td>Kim Il-sung's first Moscow visit — economic/military aid; Stalin counsels defense, not attack</td><td>Conversation records, APRF; CWIHP translations</td></tr>
+      <tr><td>DEC 1949 – FEB 1950</td><td><span class="tag sov">SOV</span></td><td>Stalin–Mao summit, Moscow — Sino-Soviet Treaty of Friendship, Alliance and Mutual Assistance (14 Feb)</td><td>Conversation records, APRF; CWIHP "Stalin–Mao" file</td></tr>
+      <tr><td>30 MAR – 25 APR 1950</td><td><span class="tag sov">SOV</span></td><td>Kim &amp; Pak in Moscow — three Stalin meetings; invasion approved in principle, conditional on Mao</td><td>Int'l Dept report, APRF; Bajanov reconstruction; see §II doc 4</td></tr>
+      <tr><td>13–16 MAY 1950</td><td><span class="tag sov">SOV</span></td><td>Kim in Beijing — Mao's consent, after the 14 May Filippov confirmation</td><td>Roshchin cables, APRF d. 331; Chinese memoirs (Shi Zhe)</td></tr>
+      <tr><td>25–26, 30 JUN 1950</td><td><span class="tag west">WEST</span></td><td>Blair House meetings &amp; follow-ons — US intervention decided step by step</td><td>Jessup memoranda, FRUS 1950 vol. VII</td></tr>
+      <tr><td>25 JUN – 7 JUL 1950</td><td><span class="tag west">WEST</span></td><td>UN Security Council sessions — Resolutions 82, 83, 84</td><td>UN verbatim records (S/PV.473–476); UN Digital Library</td></tr>
+      <tr><td>OCT 1950</td><td><span class="tag sov">SOV</span></td><td>Zhou Enlai &amp; Lin Biao meet Stalin at his Black Sea dacha — Soviet air cover for Chinese intervention haggled over</td><td>Conflicting records: Shi Zhe memoir vs. Mansourov's APRF-based account, CWIHP Bulletin 6–7</td></tr>
+      <tr><td>15 OCT 1950</td><td><span class="tag west">WEST</span></td><td>Wake Island conference — Truman &amp; MacArthur</td><td>"Substance of Statements," FRUS 1950 vol. VII</td></tr>
+      <tr><td>4–8 DEC 1950</td><td><span class="tag west">WEST</span></td><td>Truman–Attlee talks, Washington — atomic-use scare, allied strategy</td><td>Memoranda of conversation, FRUS 1950 vols. III &amp; VII</td></tr>
+      <tr><td>JUL 1951 – JUL 1953</td><td><span class="tag meet">JOINT</span></td><td>Armistice negotiations, Kaesong then Panmunjom — 159 plenary sessions, ending 27 July 1953</td><td>UNC negotiation records (NARA RG 333); FRUS 1951–54; communist-side traffic in APRF/CWIHP</td></tr>
+      <tr><td>AUG 1952 – MAR 1953</td><td><span class="tag sov">SOV</span></td><td>Zhou Enlai and Kim in Moscow; after Stalin's death, the 19 March 1953 Council of Ministers resolution to end the war</td><td>Conversation records &amp; resolution, APRF; CWIHP Bulletin 6–7</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ==================== VI. ARCHIVES ==================== -->
+<section id="archives">
+  <div class="sec-head"><span class="sec-no">SECTION VI</span><h2>Archives &amp; collections</h2></div>
+  <ul class="arch-list">
+    <li>
+      <div class="arch-name">Wilson Center Digital Archive — CWIHP Korean War collections</div>
+      <p>The indispensable portal: hundreds of Soviet, Chinese and North Korean documents in English translation, each with its original fond/opis/delo citation. Start with the "Korean War Origins, 1945–1950" collection. <a href="https://digitalarchive.wilsoncenter.org/topics/korean-war-origins-1945-1950">digitalarchive.wilsoncenter.org</a></p>
+    </li>
+    <li>
+      <div class="arch-name">APRF — Archive of the President of the Russian Federation</div>
+      <p>Stalin's personal fond (f. 45, op. 1): the Korea correspondence in dd. 346–348, the Mao traffic in dd. 331–334. Closed archive; accessible only through the 1990s declassified transfers and the Wilson Center translations.</p>
+    </li>
+    <li>
+      <div class="arch-name">AVPRF — Foreign Policy Archive of the Russian Federation</div>
+      <p>Foreign Ministry copies of the Pyongyang embassy traffic (f. 059a for ciphered telegrams), the Shtykov–Vyshinsky channel, and the UN correspondence. Source of the 1994 Yeltsin transfer to Seoul.</p>
+    </li>
+    <li>
+      <div class="arch-name">RGASPI — Russian State Archive of Socio-Political History</div>
+      <p>Party records and a parallel Stalin fond (f. 558, op. 11), including copies of the 30 January 1950 telegram file. Partially digitised via the Stalin Digital Archive.</p>
+    </li>
+    <li>
+      <div class="arch-name">FRUS — Foreign Relations of the United States (Office of the Historian)</div>
+      <p>The official published US record, free and full-text: 1950 vol. VII (Korea) for the invasion year including Blair House, Wake Island and NSC-81; 1950 vol. I for NSC-68; 1951 vol. VII and 1952–54 vol. XV for the armistice. <a href="https://history.state.gov/historicaldocuments/frus1950v07">history.state.gov</a></p>
+    </li>
+    <li>
+      <div class="arch-name">Harry S. Truman Library — online collections</div>
+      <p>"The Korean War and Its Origins" and "Prelude to Conflict" collections: White House files, NSC meeting records, Elsey papers, drafts of the June 1950 statements, MacArthur dismissal documents. <a href="https://www.trumanlibrary.gov/library/online-collections/korean-war-and-its-origins">trumanlibrary.gov</a></p>
+    </li>
+    <li>
+      <div class="arch-name">UN Digital Library / UN Archives</div>
+      <p>Security Council resolutions (S/RES/82–84 (1950)) and verbatim meeting records of June–July 1950; UN Command files. <a href="https://digitallibrary.un.org">digitallibrary.un.org</a></p>
+    </li>
+    <li>
+      <div class="arch-name">UN Security Council — biological-warfare file, 1952</div>
+      <p>The DPRK/PRC charges and appeals (S/2684 series) and the Soviet transmittal of the International Scientific Commission report (S/2802, 1 October 1952); the surrounding US replies and the ICRC/WHO investigation offer are in the same run of Council documents. <a href="https://digitallibrary.un.org">digitallibrary.un.org</a></p>
+    </li>
+    <li>
+      <div class="arch-name">Wilson Center Digital Archive — Korean War BW dossier</div>
+      <p>The twelve Presidential-Archive documents translated by Weathersby, the Wu Zhili account, and the Mao–Stalin correspondence on the campaign, each with commentary — the fabrication-thesis counterpart to the ISC report. <a href="https://digitalarchive.wilsoncenter.org/document/113747">digitalarchive.wilsoncenter.org</a></p>
+    </li>
+    <li>
+      <div class="arch-name">NARA — US National Archives</div>
+      <p>RG 218 (Joint Chiefs), RG 333 (armistice negotiation records), RG 338/554 (Eighth Army and UN Command), plus captured North Korean records seized in Pyongyang in October 1950 (RG 242) — a unique window into the DPRK state at war. <a href="https://www.archives.gov">archives.gov</a></p>
+    </li>
+  </ul>
+</section>
+
+<!-- ==================== VII. SCHOLARSHIP ==================== -->
+<section id="reading">
+  <div class="sec-head"><span class="sec-no">SECTION VII</span><h2>Scholarship on the file</h2></div>
+  <ul class="arch-list">
+    <li>
+      <div class="arch-name">Kathryn Weathersby — CWIHP Working Papers 8 &amp; 39</div>
+      <p>The foundational translation and analysis of the Soviet Korea file: "Soviet Aims in Korea and the Origins of the Korean War" (1993) and "Should We Fear This? Stalin and the Danger of War with America" (2002). Free PDFs via the Wilson Center's CWIHP working paper series. <a href="https://www.wilsoncenter.org/collection/cold-war-international-history-project-bulletin">wilsoncenter.org</a></p>
+    </li>
+    <li>
+      <div class="arch-name">CWIHP Bulletin, issues 5 (1995) and 6–7 (1995/96)</div>
+      <p>The first mass publication of the translated documents with scholarly commentary — the October 1950 Stalin–Mao exchanges, the Zhou–Stalin dacha meeting dispute, the armistice endgame.</p>
+    </li>
+    <li>
+      <div class="arch-name">Evgueni Bajanov &amp; Natalia Bajanova — <em>The Korean Conflict, 1950–53</em></div>
+      <p>Written with privileged early access to the APRF file; the principal source for the content of the April 1950 Stalin–Kim conversations.</p>
+    </li>
+    <li>
+      <div class="arch-name">Shen Zhihua — <em>Mao, Stalin and the Korean War</em></div>
+      <p>The Chinese side of the triangle, from Chinese archives and memoirs; essential on Mao's decision and the October 1950 crisis.</p>
+    </li>
+    <li>
+      <div class="arch-name">Alexandre Mansourov — CWIHP studies on the Chinese intervention</div>
+      <p>APRF-based reconstruction of the 1–19 October 1950 decision chain, including the contested record of the Black Sea dacha meeting.</p>
+    </li>
+    <li>
+      <div class="arch-name">The germ-warfare debate — the two cases</div>
+      <p>For the fabrication thesis: Kathryn Weathersby, "Deceiving the Deceivers," and Milton Leitenberg, "New Russian Evidence on the Korean War Biological Warfare Allegations," both in <em>CWIHP Bulletin</em> 11 (Winter 1998), and Leitenberg's <em>China's False Allegations…</em> (CWIHP Working Paper 78, 2016). For the case that attacks occurred: Stephen Endicott &amp; Edward Hagerman, <em>The United States and Biological Warfare: Secrets from the Early Cold War and Korea</em> (1998); Thomas Powell's articles in <em>Socialism &amp; Democracy</em>; and Nicholson Baker, <em>Baseless</em> (2021), on the FOIA record. Tom Buchanan, "The Courage of Galileo" (<em>History</em>, 2001), treats Needham's role.</p>
+    </li>
+    <li>
+      <div class="arch-name">The interpretive poles</div>
+      <p>John Lewis Gaddis, <em>We Now Know</em> (1997) — the post-archival synthesis assigning initiative to the Stalin–Kim–Mao triangle; Bruce Cumings, <em>The Origins of the Korean War</em> (2 vols., 1981/1990) and <em>The Korean War: A History</em> (2010) — the civil-war framework, written largely before the Soviet releases and maintained after them; William Stueck, <em>The Korean War: An International History</em> (1995) — the standard diplomatic history bridging both.</p>
+    </li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Compiled with Claude · sources as linked · companion to file HOL/1932–33</div>
+    <div>APRF f. 45 · op. 1 · d. 346</div>
+  </div>
+</footer>
+
+</body>
+</html>
